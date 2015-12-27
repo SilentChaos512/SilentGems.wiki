@@ -1,6 +1,9 @@
 Welcome to the SilentGems wiki!
 
-Very much WIP as I work out how to best present the information (and find time to write stuff down...)
+**Downloads:** Always download from Curse or CurseForge! http://minecraft.curseforge.com/projects/silents-gems  
+I don't upload anywhere else, so don't trust other sites.
+
+This Wiki is very much WIP as I work out how to best present the information (and find time to write stuff down...)
 For now, I'll just make an outline/list of pages that need to be written and see where that goes.
 
 Probably also need a page describing differences between this mod's tools and vanilla. Also any other game mechanics not directly related to specific items/blocks.
