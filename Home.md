@@ -7,7 +7,8 @@ Probably also need a page describing differences between this mod's tools and va
 
 Blocks
 * All general building blocks (bricks, lamps, gem blocks)
-* Ores
+* [Gem Ores](https://github.com/SilentChaos512/SilentGems/wiki/Gem-Ores)
+* [Chaos Ore](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Ore)
 * Fluffy Blocks
 * Glow Roses
 * Teleporters (include linking mechanics there?)
