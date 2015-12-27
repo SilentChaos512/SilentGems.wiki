@@ -6,7 +6,7 @@ There are currently four tiers of tools (not counting gag tools). You don't need
 * **Flint**: Stone mining level, better stats. They can be made as soon as you find wood and gravel, so you won't even need to touch wood/stone tools if you don't want to.
 * **Regular Gems**: Iron mining level, better stats. Probably the easiest tier to skip, but still useful.
 * **Supercharged Gems**: Mining level 4 (one above diamond), better stats than diamond. You will likely spend a while with these, so get comfortable handling them!
-* **Chaos**: Made from crystallized chaos essence. That means you'll need a nether star! Same mining level as supercharged, high durability, insane mining speeds, and [special abilities](https://github.com/SilentChaos512/SilentGems/wiki/_new#chaos-skills)! It will take some time to make chaos tools, but your patience will be rewarded...
+* **Chaos**: Made from crystallized chaos essence. That means you'll need a nether star! Same mining level as supercharged, high durability, insane mining speeds, and [special abilities](https://github.com/SilentChaos512/SilentGems/wiki/Tools#chaos-skills)! It will take some time to make chaos tools, but your patience will be rewarded...
 
 ### Decorating
 By crafting a tool with a tool material, you can change the appearance of different parts of the tool! The materials must be adjacent to the tool (positioning matters). Currently, I estimate there are 48,195,000 possible tools. Yikes.
