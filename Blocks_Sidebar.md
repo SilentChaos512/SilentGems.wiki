@@ -1,2 +1,0 @@
-Gem Ore
-Chaos Ore
