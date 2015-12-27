@@ -1,1 +1,30 @@
 Welcome to the SilentGems wiki!
+
+Very much WIP as I work out how to best present the information (and find time to write stuff down...)
+For now, I'll just make an outline/list of pages that need to be written and see where that goes.
+
+Probably also need a page describing differences between this mod's tools and vanilla. Also any other game mechanics not directly related to specific items/blocks.
+
+Blocks
+* All general building blocks (bricks, lamps, gem blocks)
+* Ores
+* Fluffy Blocks
+* Glow Roses
+* Teleporters (include linking mechanics there?)
+* Chaos Altar/Pylons (probably work on this later, since they need a re-write)
+
+Items
+* Tools?
+* Armor?
+* Gems and Shards
+* Chaos Essence (all tiers)
+* Enchantment Tokens
+* Tool Upgrades
+* Chaos Gems and Runes
+* Torch Bandolier
+* Teleporter Linker
+* Return Home Charm
+* Crafting Materials general page (for all the random stuff?)
+* Chaos Coal
+* Food
+* Summon Kitty/Puppy
