@@ -9,7 +9,7 @@ Blocks
 * All general building blocks (bricks, lamps, gem blocks)
 * [Gem Ores](https://github.com/SilentChaos512/SilentGems/wiki/Gem-Ores)
 * [Chaos Ore](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Ore)
-* Fluffy Blocks
+* [Fluffy Blocks](https://github.com/SilentChaos512/SilentGems/wiki/Fluffy-Blocks)
 * Glow Roses
 * Teleporters (include linking mechanics there?)
 * Chaos Altar/Pylons (probably work on this later, since they need a re-write)
@@ -25,6 +25,7 @@ Items
 * Torch Bandolier
 * Teleporter Linker
 * Return Home Charm
+* [Fluffy Puff](https://github.com/SilentChaos512/SilentGems/wiki/Fluffy-Puff)
 * Crafting Materials general page (for all the random stuff?)
 * Chaos Coal
 * Food
