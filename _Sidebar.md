@@ -7,3 +7,4 @@ Blocks
 
 Items
 * [Enchantment Tokens](https://github.com/SilentChaos512/SilentGems/wiki/Enchantment-Tokens)
+* [Gems](https://github.com/SilentChaos512/SilentGems/wiki/Gems)
