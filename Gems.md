@@ -1,14 +1,21 @@
-Gems are the primary crafting item in Silent's Gems. There are **48 kinds total**, or less in some older versions (either 32 or 12). Gems can be broken down into shards or compacted into blocks. They can also be crafted with chaos essence and glowstone dust to create supercharged gems. A variety of building blocks can also be crafted. As always, use a mod like JEI to view recipes.
+Gems are the primary crafting item in Silent's Gems. There are **48 kinds total**, or less in ancient versions (either 32 or 12). Gems can be broken down into shards or compacted into blocks. They can also be crafted with chaos essence and glowstone dust to create supercharged gems. A variety of building blocks can also be crafted. As always, use a mod like JEI to view recipes.
+
+**Note:** Beryl was recently renamed to Green Sapphire. It retains both ore dictionary keys until the Minecraft 1.13 rewrite happens.
 
 ![All the shinies](https://i.imgur.com/yiyuWUZ.png)
+
+Yes, this screenshot is outdated. But the colors are correct at least.
 
 ## 48 Kinds!?
 
 Each gem also has its own unique set of stats for tools. Some are more durable, some dig faster, etc. Hover over a gem and hold the Shift key for more information. This works with all "tool parts", not just gems!
 
-### Gem Sets
+### Sets
 
-The gems are divided into three sets: classic, dark, and light. The classic gems spawn in the overworld. The dark gems spawn in the Nether and are the slightly different hues and darker shades. The light gems spawn in the End are also slightly different hues, and lighter shades.
+The gems are divided into three sets: classic, dark, and light.
+* Classic - Found in the overworld and similar dimensions. Twelve of the sixteen were found in Silent's Gems 1.0.0 (classic version).
+* Dark - Found in the Nether. These have darker shades and slightly different hues. Added in 2.0.0(?), the Minecraft 1.9 rewrite.
+* Light - Found in the End. These have ligher shades and slightly different hues, aside from the last two which have more unique colors. Added in 2.5.0.
 
 ## For Tool Crafting
 
