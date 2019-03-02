@@ -8,6 +8,15 @@ The supercharger is a block capable of enhancing Silent Gear main materials far 
 - Chaos-producing block (1 or more pylon and/or node)
 - Materials to craft tier 1 charging agent
 
+### 1.13+ Notes
+Starting in 1.13, block tags are used to set which blocks are used in the supercharger's pillars, meaning you can fully customize them. You cannot change the number of blocks required, only what blocks are accepted for each position. To do this, just override the tag JSON's in `data/silentgems/tags/blocks/supercharger_pillar/` with a data pack.
+- `cap.json` - The top-most block
+- `level1.json` - The bottom block of tier 1 pillars
+- `level2.json` - The bottom block of tier 2 pillars
+- `level3.json` - The bottom blocks of tier 3 pillars
+
+Refer to the Minecraft wiki if you are not familiar with tags: [https://minecraft.gamepedia.com/Tag](https://minecraft.gamepedia.com/Tag)
+
 ## Setting Up
 The supercharger is a multi-block structure (to some extend). The supercharger itself is a single block, but it also **requires four pillars to function**. The are three different pillar levels and the supercharger will operate at the lowest pillar level. Chaos is also required. Pylons and nodes may be placed anywhere, they will not interfere with pillar detection.
 
