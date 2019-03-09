@@ -5,6 +5,6 @@ I don't upload anywhere else, so don't trust other sites.
 
 # Notes on Minecraft 1.13.2
 
-This is a major rewrites. Block and item ID's are all different because of The Flattening. This means compatibility with older versions is... not great to say the least.
+This is a major rewrite. Block and item ID's are all different because of The Flattening. This means compatibility with older versions is... not great to say the least.
 
 The old tool and armor system is gone and Silent Gear has taken full control. If you want tools and armor, you need to install both Silent's Gems and Silent Gear. Both mods can be used separately, of course.
