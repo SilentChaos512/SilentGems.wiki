@@ -2,3 +2,9 @@ Welcome to the Silent's Gems wiki! It's a bit lacking right now, but I am active
 
 **Downloads:** Always download from Curse or CurseForge! http://minecraft.curseforge.com/projects/silents-gems  
 I don't upload anywhere else, so don't trust other sites.
+
+# Notes on Minecraft 1.13.2
+
+This is a major rewrites. Block and item ID's are all different because of The Flattening. This means compatibility with older versions is... not great to say the least.
+
+The old tool and armor system is gone and Silent Gear has taken full control. If you want tools and armor, you need to install both Silent's Gems and Silent Gear. Both mods can be used separately, of course.
