@@ -2,15 +2,17 @@ There are 48 gem ores, one for each gem. The 16 classic gems spawn in the overwo
 Config options for world generation are in the "world" category, near the bottom of the file.
 
 ## Harvesting
-* You will need a pickaxe with mining level 2 (diamond) to harvest. A flint pickaxe with the iron-tipped upgrade is recommended for your first harvest.
-* Fortune and Silk Touch work.
+* You will need a pickaxe with mining level 2 (iron-tier) to harvest.
+* Fortune and silk touch work.
 * Gem ores can be processed in the some machines from other mods (grinders, crushers, etc.)
 
 ## Default Ore Generation
 
 These are the default world generation settings. You may tweak them to suit your needs.
 
-The type of gem is selected randomly when generating each vein. All gems are equally common, but the randomness can make them seem unbalanced.
+In Minecraft 1.13.2, a few types of gems are selected for each biome, with some variation in vein size, count, and min/max height. This is currently based on your PC username (subject to change, I'm still experimenting). In the Nether and The End, multi-gem ore spawns instead, as those dimensions do not have many biomes. Again, this may change.
+
+In 1.12.2 and lower, the type of gem is selected randomly when generating each vein. All gems are equally common, but the randomness can make them seem unbalanced.
 
 ### Classic Gems
 * Found at Y-levels 5 ~ 45
