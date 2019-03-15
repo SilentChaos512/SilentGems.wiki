@@ -11,4 +11,6 @@ Items
 * [Enchantment Tokens](https://github.com/SilentChaos512/SilentGems/wiki/Enchantment-Tokens)
 * [Gems](https://github.com/SilentChaos512/SilentGems/wiki/Gems)
 * [Soul Gems](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Gems)
+
+Legacy Features (1.12.2)
 * [Tools and Armor](https://github.com/SilentChaos512/SilentGems/wiki/Tools-and-Armor)
