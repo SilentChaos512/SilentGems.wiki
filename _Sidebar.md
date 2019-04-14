@@ -4,11 +4,13 @@ Blocks
 * [Chaos Ore](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Ore)
 * [Gem Ore](https://github.com/SilentChaos512/SilentGems/wiki/Gem-Ores)
 * [Material Grader](https://github.com/SilentChaos512/SilentGems/wiki/Material-Grader)
+* [Pedestals](https://github.com/SilentChaos512/SilentGems/wiki/Pedestals)
 * [Supercharger (SGear)](https://github.com/SilentChaos512/SilentGems/wiki/Supercharger-(SGear))
 * [Token Enchanter](https://github.com/SilentChaos512/SilentGems/wiki/Token-Enchanter)
 
 Items
 * [Chaos Gems and Runes](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Gems-and-Runes)
+* [Chaos Orbs](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Orbs)
 * [Enchantment Tokens](https://github.com/SilentChaos512/SilentGems/wiki/Enchantment-Tokens)
 * [Gems](https://github.com/SilentChaos512/SilentGems/wiki/Gems)
 * [Soul Gems](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Gems)
