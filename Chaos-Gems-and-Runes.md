@@ -12,15 +12,21 @@ Chaos gems are items which apply buffs to players when enabled, producing chaos 
 
 Each rune adds one level of a "buff". Different buffs will use a different number of slots, with higher levels requiring additional slots (usually one or two per extra level).
 
-Once a chaos gem has at least one rune applied, you can enable or disable it by using the chaos gem (right-click). Chaos will be generated depending on the buffs, and whether they are considered active or inactive. Typically, a buff is "active" if you are benefiting from it. For example, jump boost is active while you are in the air, water breathing is active underwater, etc.
-
 ## Minecraft 1.12.2 and Lower
 
 Chaos was an energy system in 1.12.2 and earlier, so chaos gems must be charged to work. Place them in a chaos altar with nodes or pylons nearby. Most buffs will drain a fixed amount in 1.12.2 and lower, regardless of whether you are benefiting from them or not.
 
+# Using
+
+Once a chaos gem has at least one rune applied, you can enable or disable it by using the chaos gem (right-click). Chaos will be generated depending on the buffs, and whether they are considered active or inactive. Typically, a buff is "active" if you are benefiting from it. For example, jump boost is active while you are in the air, water breathing is active underwater, etc. Most buffs still generate chaos while inactive, but the amount is much smaller. Consider disabling chaos gems when not in use.
+
+## Pedestals
+
+When placed on a pedestal, chaos gems can apply effects to all players in a small radius. Redstone can be used to enable/disable the chaos gem. Chaos generated is slightly discounted if multiple players are in the area of effect.
+
 # Crafting
 
-In Minecraft 1.13.2 and higher, both chaos gems and chaos runes are crafted in the token enchanter. Recipes are visible in Roughly Enough Items (REI).
+In Minecraft 1.13.2 and higher, both chaos gems and chaos runes are crafted in the token enchanter. Recipes are visible in Just Enough Items (JEI) and Roughly Enough Items (REI).
 
 In Minecraft 1.12.2 and lower, normally vanilla crafting is used. Recipes are visible in Just Enough Items (JEI).
 
