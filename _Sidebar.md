@@ -5,6 +5,7 @@ Blocks
 * [Gem Ore](https://github.com/SilentChaos512/SilentGems/wiki/Gem-Ores)
 * [Material Grader](https://github.com/SilentChaos512/SilentGems/wiki/Material-Grader)
 * [Pedestals](https://github.com/SilentChaos512/SilentGems/wiki/Pedestals)
+* [Soul Urn](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Urn)
 * [Supercharger (SGear)](https://github.com/SilentChaos512/SilentGems/wiki/Supercharger-(SGear))
 * [Token Enchanter](https://github.com/SilentChaos512/SilentGems/wiki/Token-Enchanter)
 
