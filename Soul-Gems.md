@@ -6,9 +6,9 @@
 
 # Introduction
 
-Soul gems are used for crafting some items. In Minecraft 1.13.2 and up, soul gems are automatically assigned to (and will occasionally drop from) most living entities†. Soul gems have one or two elements, selected randomly for each world (based on the seed). The elements determine the properties of gear souls.
+Soul gems are used for crafting some items. In Minecraft 1.13.2 and up, soul gems are automatically assigned to (and will occasionally drop from) most living entities†, including those from other mods. Soul gems have one or two elements, selected randomly for each world (based on the seed). The elements determine the properties of gear souls.
 
-> † All living entities... except armor stands.
+> † All living entities... except armor stands. You may also see cases where soul gems are created for other "living" mod entities. These will probably be unobtainable.
 
 # Uses
 
