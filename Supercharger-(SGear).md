@@ -4,8 +4,8 @@ The supercharger is a block capable of enhancing Silent Gear main materials far 
 ### What you need (minimum for tier 1)
 - Supercharger block
 - Chaos iron blocks (x4)
-- Gems blocks (x4, any variety)
-- Chaos-producing block (1 or more pylon and/or node)
+- Gem blocks (x4, any variety)
+- ~Chaos-producing block (1 or more pylon and/or node)~ 1.12.2 only
 - Materials to craft tier 1 charging agent
 
 ### 1.13+ Notes
@@ -18,9 +18,9 @@ Starting in 1.13, block tags are used to set which blocks are used in the superc
 Refer to the Minecraft wiki if you are not familiar with tags: [https://minecraft.gamepedia.com/Tag](https://minecraft.gamepedia.com/Tag)
 
 ## Setting Up
-The supercharger is a multi-block structure (to some extend). The supercharger itself is a single block, but it also **requires four pillars to function**. The are three different pillar levels and the supercharger will operate at the lowest pillar level. Chaos is also required. Pylons and nodes may be placed anywhere, they will not interfere with pillar detection.
+The supercharger is a multi-block structure (to some extent). The supercharger itself is a single block, but it also **requires four pillars to function**. There are three different pillar levels and the supercharger will operate at the lowest pillar level. In 1.12.2, a source of chaos is required. ~Pylons and nodes may be placed anywhere, they will not interfere with pillar detection.~
 
-The floor does not matter, but I added a checkerboard pattern for the sake of the screenshots.
+The floor does not matter, but I added a checkerboard pattern to show spacing in the screenshots.
 
 ### Pillars
 
@@ -35,8 +35,8 @@ _Temporary block texture. I have no idea what to do with it..._
 These are the different pillar levels. Left is level 1, middle is 2, right is 3. From top to bottom, the blocks are:
 1. Gem block (any variety)
 2. Chaos iron block
-3. Enriched chaos essence block
-4. Ender essence blocks (x2)
+3. Enriched chaos ~essence~ crystal block
+4. Ender ~essence~ crystal blocks (x2)
 
 ![](https://github.com/SilentChaos512/SilentGems/raw/1.12/wiki/supercharger2.png)
 
@@ -46,8 +46,8 @@ _Again, you can use whatever gem blocks you like, they don't need to match._
 
 The block's interface is very similar to the chaos altar: input (for main materials) on the left, output on the right, and a catalyst slot below. The "catalyst" in this case is _charging agent_. One charging agent is consumed per item supercharged. The **structure level** of the supercharger (lowest pillar level) and the **tier of the charging agent** determine what level of the supercharged enchantment you get. You can charge to lower levels by just using a lower-tier charging agent, no need to tear down the pillars!
 
-### Charge-ability
-Charge-ability is a _stat_ that determines how well a material **responds to supercharging**. How exactly this affects different stats varies, but most multiple the supercharge level by charge-ability and do something with that. Some will ignore charge-ability (e.g. harvest level, increased by one per supercharge level for all materials). Some stats (durability and armor durability) have exponential increases.
+### Chargeability
+Chargeability ("charge-ability", like enchantability) is a _stat_ that determines how well a material **responds to supercharging**. How exactly this affects different stats varies, but most multiply the supercharge level by chargeability and do something with that. Some will ignore chargeability (e.g. harvest level, increased by one per supercharge level for all materials). Some stats (durability and armor durability) have exponential increases.
 
 ### Implementation Details
 Supercharging is done through an **enchantment** (mostly for the glow effect), which you can only get through the supercharger. This enchantment has no effect on anything but main parts. It is _not transferred to crafted gear_ and has no effect on them, but the enchantment levels and other data on each part is saved in NBT (for stat recalculations, which Silent Gear does occasionally).
