@@ -44,3 +44,22 @@ This recipe creates a cow spawn egg using cow soul gems and an egg. This is a sh
   }
 }
 ```
+
+# Using in Loot Tables
+
+Added in version 3.1.0 (Minecraft 1.14.2), a function is added for setting the soul on a soul gem. Just add the `silentgems:set_soul` function to an item entry. Remember that if you have **multiple entries with the same item in a pool**, you need to add a unique `entryName` to each entry!
+
+```json
+{
+    "type": "item",
+    "name": "silentgems:soul_gem",
+    "entryName": "bat_soul",
+    "weight": 2,
+    "functions": [
+        {
+            "function": "silentgems:set_soul",
+            "soul": "minecraft:bat"
+        }
+    ]
+}
+```
