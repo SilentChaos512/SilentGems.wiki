@@ -26,7 +26,7 @@ Soul gems are distinguished by NBT, so a custom ingredient type is needed if you
         "soul": "minecraft:cow"
     }
     ```
-* `silentgems:soul_elements` - Matches primary and/or secondary elements of soul gems
+* `silentgems:soul_elements` - Matches primary and/or secondary elements of soul gems. Both the `primary` and `secondary` properties are _optional_. If omitted, that element is ignored. In other words, having just `primary` will ignore the secondary element of the soul gem.
 
     ```json
     {
