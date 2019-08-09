@@ -18,6 +18,24 @@ Silent's Gems provides two uses for soul gems: soul urns and gear souls (formerl
 
 Soul gems are distinguished by NBT, so a custom ingredient type is needed if you want to use specific soul gems. An example is included below, but in short, the `type` is `silentgems:soul_gem`, and it has one extra property, `soul`, which is the entity ID.
 
+* `silentgems:soul_gem` - Matches a specific soul gem, given by the `soul` property
+
+    ```json
+    {
+        "type": "silentgems:soul_gem",
+        "soul": "minecraft:cow"
+    }
+    ```
+* `silentgems:soul_elements` - Matches primary and/or secondary elements of soul gems
+
+    ```json
+    {
+        "type": "silentgems:soul_elements",
+        "primary": "fire",
+        "secondary": "monster"
+    }
+    ```
+
 ## An Example
 
 This recipe creates a cow spawn egg using cow soul gems and an egg. This is a shaped recipe, but it could be shapeless or anything that takes vanilla recipe ingredients, like token enchanter recipes.
