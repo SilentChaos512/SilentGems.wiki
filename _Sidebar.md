@@ -16,5 +16,8 @@ Items
 * [Gems](https://github.com/SilentChaos512/SilentGems/wiki/Gems)
 * [Soul Gems](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Gems)
 
+Mechanics
+* [Chaos](https://github.com/SilentChaos512/SilentGems/wiki/Chaos)
+
 Legacy Features (1.12.2)
 * [Tools and Armor](https://github.com/SilentChaos512/SilentGems/wiki/Tools-and-Armor-(Legacy))
