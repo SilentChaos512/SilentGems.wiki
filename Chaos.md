@@ -22,7 +22,8 @@ If you want to test an event, you can use the `/sg_chaos trigger_event` command 
 
 ### List of Chaos Events
 
-- Chaos Lightning `silentgems:chaos_lightning` - A lightning strike is triggered near the player, even in clear weather
+- Lightning `silentgems:lightning` - A single lightning strike occurs near the player, even in clear weather. The lightning bolt can ignite blocks like vanilla.
+- Chaos Lightning `silentgems:chaos_lightning` - Multiple lightning strikes occur near the player, but do not ignite fires.
 - Block Corruption `silentgems:corrupt_blocks` - Changes stone and dirt into "corrupted" versions. Corrupted blocks have a small chance of reverting each tick.
 - Corrupted Slimes `silentgems:corrupted_slimes` - Spawns corrupted slimes near the player
 - Spawn Wisps `silentgems:spawn_wisps` - Spawns of group of wisps (single random element) near the player
