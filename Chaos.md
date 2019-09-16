@@ -6,6 +6,21 @@ Both the world and all players have chaos. Players will slowly leak their chaos 
 
 Chaos orbs can be used to safely absorb chaos. Chaos that would have been added to the player can be absorbed if the player is carrying an orb. Chaos that would go to the world can be absorbed if an orb is on a nearby pedestal. Chaos orbs will break after absorbing a set amount of chaos. They are also not 100% efficient, leaking a tiny bit of chaos they would have absorbed to the world.
 
+## Chaos Sources
+
+This is a list of blocks and items that can produce chaos.
+
+- Blocks
+  - Chaos ore (when "lit")
+  - Supercharger
+  - Teleporters
+  - Token enchanter
+  - Transmutation altar
+- Items
+  - Chaos gems
+  - Return home charm
+  - Silent Gear tools with the Chaotic trait
+
 ## Chaos Events
 
 Chaos can cause certain events to occur. All chaos events have a **minimum chaos level** that must be reached before they can trigger. The chance an event will occur increases as chaos levels increase above the minimum. At minimum chaos, the probability is extremely low. On a positive note however, **chaos events also dissipate a large amount of chaos** when they occur.
