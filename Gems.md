@@ -26,9 +26,7 @@ In 1.13.2, several gems were renamed/shuffled around.
 
 Each gem also has its own unique set of stats for tools. Some are more durable, some dig faster, etc. Hover over a gem and hold the Shift key for more information. This works with all "tool parts", not just gems!
 
-![All the shinies](https://i.imgur.com/yiyuWUZ.png)
-
-Yes, this screenshot is outdated. But the colors are correct at least.
+![All the shinies](https://imgur.com/FLkWEje.png)
 
 # Sets
 
