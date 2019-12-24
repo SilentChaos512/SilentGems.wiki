@@ -1,7 +1,8 @@
 # Quick facts
 
 - **Found in:** version 3.0.5 (Minecraft 1.13.2) and higher
-- **Recipe data path**: `data/*/silentgems/token_recipes`
+- **Recipe type**: `silentgems:token_enchanting`
+- ~**Recipe data path**: `data/*/silentgems/token_recipes`~ (Some older versions only)
 - **Generates chaos** when working (rate depends on recipe)
 - **Not limited to enchantment tokens!**
 
@@ -13,9 +14,9 @@ The output can be anything (not just enchantment tokens) and can be enchanted. T
 
 The token enchanter requires no energy or fuel, but generates chaos while working. The amount depends on the recipe. No chaos is created while not in use.
 
-# Adding Recipes
+# Adding or Replacing Recipes
 
-Recipes are added with JSON files similar to normal recipes. These are _not_ located in the normal recipe folder. They belong in `data/*/silentgems/token_recipes`, where `*` should be replaced by your data pack's namespace. They are similar to shapeless recipes, except you can give a list of enchantments to put on the result, plus a couple other minor differences.
+Recipes are added with JSON files similar to crafting recipes. These are placed in the recipes folder. The recipe type is `silentgems:token_enchanting`. They are similar to shapeless recipes, except you can give a list of enchantments to put on the result, plus a couple other minor differences.
 
 > If you are not familiar with data packs, you can read about them [here](https://minecraft.gamepedia.com/Data_pack).
 
@@ -34,6 +35,7 @@ Recipes are added with JSON files similar to normal recipes. These are _not_ loc
 
 ```json
 {
+  "type": "silentgems:token_enchanting",
   "chaosGenerated": 200,
   "processTime": 100,
   "ingredients": {
