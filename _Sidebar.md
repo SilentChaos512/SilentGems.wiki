@@ -1,23 +1,25 @@
 [Home](https://github.com/SilentChaos512/SilentGems/wiki)
 
 Blocks
-* [Chaos Ore](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Ore)
 * [Gem Ore](https://github.com/SilentChaos512/SilentGems/wiki/Gem-Ores)
-* [Material Grader](https://github.com/SilentChaos512/SilentGems/wiki/Material-Grader)
-* [Pedestals](https://github.com/SilentChaos512/SilentGems/wiki/Pedestals)
-* [Soul Urn](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Urn)
-* [Supercharger (SGear)](https://github.com/SilentChaos512/SilentGems/wiki/Supercharger-(SGear))
-* [Token Enchanter](https://github.com/SilentChaos512/SilentGems/wiki/Token-Enchanter)
 
 Items
-* [Chaos Gems and Runes](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Gems-and-Runes)
-* [Chaos Orbs](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Orbs)
-* [Enchantment Tokens](https://github.com/SilentChaos512/SilentGems/wiki/Enchantment-Tokens)
 * [Gems](https://github.com/SilentChaos512/SilentGems/wiki/Gems)
-* [Soul Gems](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Gems)
 
 Mechanics
-* [Chaos](https://github.com/SilentChaos512/SilentGems/wiki/Chaos)
 
-Legacy Features (1.12.2)
-* [Tools and Armor](https://github.com/SilentChaos512/SilentGems/wiki/Tools-and-Armor-(Legacy))
+Legacy Features
+- Silent's Gems 3 and below
+  - [Chaos](https://github.com/SilentChaos512/SilentGems/wiki/Chaos)
+  - [Chaos Gems and Runes](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Gems-and-Runes)
+  - [Chaos Orbs](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Orbs)
+  - [Chaos Ore](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Ore)
+  - [Enchantment Tokens](https://github.com/SilentChaos512/SilentGems/wiki/Enchantment-Tokens)
+  - [Pedestals](https://github.com/SilentChaos512/SilentGems/wiki/Pedestals)
+  - [Soul Gems](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Gems)
+  - [Soul Urn](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Urn)
+  - [Supercharger (SGear)](https://github.com/SilentChaos512/SilentGems/wiki/Supercharger-(SGear))
+  - [Token Enchanter](https://github.com/SilentChaos512/SilentGems/wiki/Token-Enchanter)
+- Silent's Gems 2(?) and below
+  - [Material Grader](https://github.com/SilentChaos512/SilentGems/wiki/Material-Grader)
+  - [Tools and Armor](https://github.com/SilentChaos512/SilentGems/wiki/Tools-and-Armor-(Legacy))
