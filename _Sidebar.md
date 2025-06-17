@@ -15,7 +15,7 @@ Legacy Features
   - [Chaos Orbs](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Orbs)
   - [Chaos Ore](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Ore)
   - [Enchantment Tokens](https://github.com/SilentChaos512/SilentGems/wiki/Enchantment-Tokens)
-  - [Pedestals](https://github.com/SilentChaos512/SilentGems/wiki/Pedestals)
+  - [Pedestals](https://github.com/SilentChaos512/SilentGems/wiki/Pedestals-(legacy))
   - [Soul Gems](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Gems)
   - [Soul Urn](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Urn)
   - [Supercharger (SGear)](https://github.com/SilentChaos512/SilentGems/wiki/Supercharger-(SGear))
