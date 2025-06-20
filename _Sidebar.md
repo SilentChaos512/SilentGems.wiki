@@ -6,7 +6,7 @@ Blocks
 
 Items
 
--[Teleporter Linker](https://github.com/SilentChaos512/SilentGems/wiki/Teleporters#teleporter-linker)
+- [Teleporter Linker](https://github.com/SilentChaos512/SilentGems/wiki/Teleporters#teleporter-linker)
 
 Mechanics
 
