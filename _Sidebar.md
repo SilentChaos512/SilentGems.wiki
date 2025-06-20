@@ -2,6 +2,8 @@
 
 Blocks
 
+- [Teleporters](https://github.com/SilentChaos512/SilentGems/wiki/Teleporters)
+
 Items
 
 Mechanics
