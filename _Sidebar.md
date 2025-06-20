@@ -1,10 +1,8 @@
 [Home](https://github.com/SilentChaos512/SilentGems/wiki)
 
 Blocks
-* [Gem Ore](https://github.com/SilentChaos512/SilentGems/wiki/Gem-Ores)
 
 Items
-* [Gems](https://github.com/SilentChaos512/SilentGems/wiki/Gems)
 
 Mechanics
 
@@ -16,6 +14,7 @@ Legacy Features
   - [Chaos Ore](https://github.com/SilentChaos512/SilentGems/wiki/Chaos-Ore)
   - [Enchantment Tokens](https://github.com/SilentChaos512/SilentGems/wiki/Enchantment-Tokens)
   - [Gem Ores](https://github.com/SilentChaos512/SilentGems/wiki/Gem-Ores-(legacy))
+  - [Gems](https://github.com/SilentChaos512/SilentGems/wiki/Gems-(legacy))
   - [Pedestals](https://github.com/SilentChaos512/SilentGems/wiki/Pedestals-(legacy))
   - [Soul Gems](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Gems)
   - [Soul Urn](https://github.com/SilentChaos512/SilentGems/wiki/Soul-Urn)
